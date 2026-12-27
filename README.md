@@ -6,7 +6,7 @@ Mathematician and developer in Seville. I build the data systems that Telefónic
 
 I work in Telefónica’s Smart Cities department, on the FIWARE platform that takes in what a city’s sensors and services report and turns it into data people can query.
 
-Most of my time goes into two open-source projects, FIWARE Data Access and Kafnus. Before that I studied Mathematics and Computer Science at the Universidad Autónoma de Madrid, then took a master’s in Big Data, Data Science and AI at the Complutense. I am now on another one, in advanced mathematics, at UNED.
+I am one of the main developers of two open-source projects, Kafnus and FIWARE Data Access. I studied Mathematics and Computer Science at the Universidad Autónoma de Madrid, then took a master’s in Big Data, Data Science and AI at the Complutense. I am now on another one, in advanced mathematics, at UNED.
 
 I also like teaching mathematics. I was a student at ESTALMAT, a programme for mathematically gifted children, and now I teach some of its Saturday sessions.
 
@@ -24,6 +24,6 @@ Away from the keyboard I play padel and football, run, and climb. I also enjoy r
 ## Tools
 
 **Programming:** Python, Node.js, Java, SQL, Bash, R, C  
-**Data:** Kafka, FIWARE, PostgreSQL, MongoDB, DuckDB  
-**Models:** PyTorch, TensorFlow, scikit-learn, Pandas, NumPy  
+**Data:** Kafka, FIWARE, PostgreSQL, PostGIS, MongoDB, DuckDB, MinIO, OpenMetadata, Power BI  
+**Data Science and AI:** scikit-learn, Pandas, NumPy, SHAP, TensorFlow, PyTorch, LangChain, RAG, MCP  
 **Delivery:** Docker, FastAPI, Azure, GitHub Actions
